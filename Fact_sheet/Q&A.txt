@@ -1,0 +1,50 @@
+Step 7:ANSWER THESE 5 QUESTIONS (in your notebook or a .txt)
+
+Q-1: Which question does your tree ask FIRST, and why does that make sense?
+
+ANS- mere survay wale model mai sbse pehle "is known as king" ye question pooch rha hai,
+     and this makes sense bcz agar iska answer yes hai to directly virat kohli answer hoga model ka
+     and model ko iske lie sabse kam impurity mili hogi
+
+
+Q-2: Which max_depth did you choose? What happened to train vs test accuracy as depth grew?
+
+ANS- criterion  depth   train   test
+     gini       3      0.129  0.122
+     gini       5      0.221  0.195
+     gini       8      0.479  0.390
+     gini       None   1.000  0.878
+     entropy    3      0.245  0.195
+     entropy    5      0.730  0.537
+     entropy    8      0.988  0.707
+     entropy    None   1.000  0.707
+     i choosed max_depth as "none" bcz it gave me best result.
+     train vs test accuracy increase hui hai depth ke grew hone prr and
+     ise badhane se model jyada splits kr pata hai aur jyada better patterns prr 
+     train kr pata hai but if model ki train accuracy increase ho but no test accuracy 
+     then overfitting ho rhi hai
+
+
+Q-3: Which items does the model confuse most often, and why?
+
+ANS- sabse jyada confuse krne wala item hai abhishek sharma, ishant sharma bcz ye dono identical hai dusre player ke
+     jese ishant sharma bhuvneshwar kumar ke aur abhishek sharma yashashvi jaiswal and vaibhav suryavanshi ke inhe different 
+     krne ke lie aur questions add krne pdenge
+     Ye confusion cleaning se pehle tha Baad mein maine Abhishek Sharma, Jaiswal, 
+     Shreyas aur Hazlewood ko remove kar diya
+     
+
+Q-4: Fact-sheet tree vs survey tree: which did better on real people's answers, and why?
+
+ANS- obviosly survay tree did the better on real people's answer bcz wo multiple rows per player
+     ke data prr train hua and real data tha to usme galtiyan bhi hongi jo real person jab model sense
+     guess krayega tab bhi kr skta hai islie real world mein wo better hai
+
+
+Q-5: Name 2 questions you would remove or add to improve your game.
+
+ANS- i would remove is_lefty - iska answer logo ko nhi pta hota to ye shi nhi rhega
+     and also has_won_worldcup 
+     i would add jersy number and for whuch country does the player play fro
+     if i add more players from diffren country 
+     that would be best question according to me
